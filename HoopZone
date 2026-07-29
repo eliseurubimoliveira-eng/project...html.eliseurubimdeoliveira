@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NBA World</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+background:linear-gradient(90deg,#0046ad,#d0102a);
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+font-size:32px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:gold;
+}
+
+.hero{
+height:70vh;
+background:url('https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero div{
+background:rgba(0,0,0,.7);
+padding:40px;
+border-radius:10px;
+}
+
+.hero h2{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+section{
+padding:50px;
+}
+
+.titulo{
+font-size:35px;
+margin-bottom:30px;
+color:#ffcc00;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1d1d1d;
+border-radius:10px;
+overflow:hidden;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.card p{
+padding:0 15px 20px;
+color:#ddd;
+}
+
+.jogos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.jogo{
+background:#222;
+padding:20px;
+border-left:5px solid gold;
+border-radius:8px;
+}
+
+footer{
+background:#000;
+padding:20px;
+text-align:center;
+margin-top:50px;
+}
+
+button{
+padding:10px 20px;
+background:gold;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+font-weight:bold;
+}
+
+button:hover{
+background:orange;
+}
+
+.light{
+background:#eee;
+color:#111;
+}
+
+.light .card{
+background:white;
+color:black;
+}
+
+.light .jogo{
+background:white;
+}
+
+.light header{
+background:#0046ad;
+}
+
+.light footer{
+background:#0046ad;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h1>🏀 NBA WORLD</h1>
+
+<nav>
+<a href="#">Início</a>
+<a href="#">Notícias</a>
+<a href="#">Times</a>
+<a href="#">Jogadores</a>
+<a href="#">Jogos</a>
+</nav>
+
+<button onclick="modo()">🌙</button>
+
+</header>
+
+<div class="hero">
+
+<div>
+
+<h2>Bem-vindo ao Mundo da NBA</h2>
+
+<p>As maiores notícias, estatísticas e emoções do melhor basquete do planeta.</p>
+
+</div>
+
+</div>
+
+<section>
+
+<h2 class="titulo">Últimas Notícias</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=80">
+
+<h3>Playoffs Pegando Fogo</h3>
+
+<p>As disputas entre as maiores franquias prometem uma temporada histórica.</p>
+
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=80">
+
+<h3>Novas Estrelas da Liga</h3>
+
+<p>Jovens talentos estão dominando as quadras e chamando atenção do mundo.</p>
+
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=80">
+
+<h3>Recordes Históricos</h3>
+
+<p>Grandes jogadores seguem quebrando marcas e escrevendo seus nomes na história.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Próximos Jogos</h2>
+
+<div class="jogos">
+
+<div class="jogo">
+<h3>Lakers x Warriors</h3>
+<p>20:00</p>
+</div>
+
+<div class="jogo">
+<h3>Celtics x Heat</h3>
+<p>21:30</p>
+</div>
+
+<div class="jogo">
+<h3>Bucks x Knicks</h3>
+<p>22:00</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>NBA WORLD</h3>
+
+<p>Seu portal completo sobre a NBA.</p>
+
+</footer>
+
+<script>
+
+function modo(){
+document.body.classList.toggle("light");
+}
+
+</script>
+
+</body>
+</html>
